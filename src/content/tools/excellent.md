@@ -1,5 +1,5 @@
 ---
-title: "Excellent for Mac"
+title: "Excellent"
 link: "https://www.excellent.so/"
 thumbnail: "https://www.excellent.so/apple-touch-icon.png"
 snippet: "Review work done by Claude Code, Codex and other supported coding agents in a local macOS app."
