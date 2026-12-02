@@ -2,8 +2,8 @@
 title: "Sandscale"
 link: "https://sandscale.dev"
 thumbnail: "https://sandscale.dev/apple-touch-icon.png"
-snippet: "Firecracker microVM sandboxes and cloud workspaces for AI coding agents, reachable over a remote MCP server, CLI or SDK."
-tags: ["AI","hosting","security"]
+snippet: "Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory."
+tags: ["AI","hosting"]
 createdAt: 2026-11-28T00:00:00+05:30
 ---
 100 awake vCPU-hours/month
