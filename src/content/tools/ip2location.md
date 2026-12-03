@@ -6,5 +6,6 @@ snippet: "An IP Geolocation API tool that provides geolocation information like 
 tags: ["ip-address-api", "geolocaiton-api"]
 createdAt: 2024-04-03T00:16:43.991Z
 ---
-30K IP Geolocation API queries/month
+50K IP Geolocation API queries/month, or 1,000 per day without a key
 500 Domain WHOIS API queries/month
+50 Hosted Domain Lookup API queries/month
