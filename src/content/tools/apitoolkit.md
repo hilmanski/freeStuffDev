@@ -1,12 +1,12 @@
 ---
 createdAt: 2024-01-16T06:30:00.000Z
-title: APIToolkit
-link: https://apitoolkit.io/
-thumbnail: https://apitoolkit.io/apple-touch-icon.png
+title: Monoscope (formerly APIToolkit)
+link: https://monoscopehq.com/
+thumbnail: https://monoscopehq.com/assets/brand/logo_full_color.svg
 snippet: >-
-  Build and maintain your APIs with Less downtimes, Fewer support tickets,
-  Faster time to resolution and always up to date insights into your APIs
-tags: ["api", "monitoring"]
+  Open-source observability that autofixes and autoimproves your systems:
+  logs, traces, metrics and full API payloads in your own S3 bucket, with an
+  AI SRE that investigates errors and opens the fix
+tags: ["api", "monitoring", "open-source"]
 ---
-1 Team Member
-Free 20,000 api request per month
+Free cloud tier up to 10,000 events per day, or self-host for free (AGPL-3.0).
