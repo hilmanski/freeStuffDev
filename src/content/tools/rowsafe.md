@@ -1,13 +1,14 @@
 ---
 title: "RowSafe"
 link: "https://rowsafe.sh"
-snippet: "Open-source PostgreSQL health checks, diagnostics and tuning through the RowSafe CLI, with Linux server backups to your own storage and weekly restore tests."
+thumbnail: "https://rowsafe.sh/icon.svg"
+snippet: "Backups, restore to any second, weekly automatic restore tests and monitoring for databases on your own servers. PostgreSQL first."
 tags: ["backup", "database"]
 createdAt: 2026-10-15T18:53:15Z
 ---
-Free hosted protection plan for 1 server and 3 databases
-10 GB of included RowSafe Storage
-Continuous PostgreSQL backups, point-in-time recovery and weekly restore tests
-Hosted protection requires an existing server and enrolled agent; managed database hosting is separately paid
-Standalone PostgreSQL CLI health checks and diagnostics through direct database access
-Apache-2.0 covers the agent, CLI and MCP server; the hosted service is separate
+Free plan with every feature: up to 25 servers and 200 databases
+10 GB of RowSafe Storage for backups, or use your own bucket
+Continuous PostgreSQL backups and restore to any second
+Weekly automatic restore tests
+Health checks and monitoring, logs kept 7 days
+Apache-2.0 agent, CLI and MCP server; the hosted service is separate
