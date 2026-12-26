@@ -1,6 +1,6 @@
 ---
 title: "SuperToken"
-link: "https://std.ai.id"
+link: "https://supertoken.id"
 thumbnail: "https://std.ai.id/favicon.ico"
 snippet: "Prepaid AI API marketplace for developers offering 50+ LLMs via OpenAI- and Anthropic-compatible endpoints with free-tier models."
 tags: ["ai", "api"]
