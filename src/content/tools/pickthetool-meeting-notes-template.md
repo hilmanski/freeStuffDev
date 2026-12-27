@@ -1,7 +1,7 @@
 ---
 title: "PickTheTool meeting notes template"
 link: "https://pickthetool.com/meeting-notes-template/"
-thumbnail: "https://pickthetool.com/wp-content/uploads/P-300x300.png"
+thumbnail: "https://pickthetool.com/wp-content/uploads/cropped-pickthetool-web-site-icon-1024x1024-r1-192x192.png"
 snippet: "Free meeting notes template and editor for recording decisions, agreed actions and open questions."
 tags: ["productivity", "note-taking"]
 createdAt: 2026-11-02T00:00:00.000Z
