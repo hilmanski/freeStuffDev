@@ -14,4 +14,4 @@ Free version needs no account.
 Session library for 41 AI apps and CLIs (45 session formats), searchable by title and full conversation.
 Live activity view that flags sessions waiting for your input.
 Usage tracking across 9 providers in one panel.
-Optional PRO upgrade is $15/year.
+Optional PRO upgrade is paid.
